@@ -1,0 +1,121 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Velum app icon: origami manuscript folio & burnished copper pen nib on a warm espresso tile.
+       Source of truth. Regenerate the icon set from apps/desktop with:
+       pnpm exec tauri icon src-tauri/app-icon.svg -->
+  <defs>
+    <!-- Espresso tile background -->
+    <linearGradient id="velumTile" x1="120" y1="0" x2="904" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#302017"/>
+      <stop offset="0.52" stop-color="#21150F"/>
+      <stop offset="1" stop-color="#140C08"/>
+    </linearGradient>
+
+    <!-- Subtle warm copper radial halo -->
+    <radialGradient id="velumGlow" cx="512" cy="480" r="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E0762B" stop-opacity="0.34"/>
+      <stop offset="0.48" stop-color="#B64A08" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#B64A08" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Soft inner vignette border -->
+    <linearGradient id="velumBorder" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F2C894" stop-opacity="0.32"/>
+      <stop offset="0.5" stop-color="#D97B38" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#F2C894" stop-opacity="0.20"/>
+    </linearGradient>
+
+    <!-- Left manuscript wing (luminous ivory parchment) -->
+    <linearGradient id="leftWing" x1="210" y1="180" x2="512" y2="700" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFDFA"/>
+      <stop offset="0.6" stop-color="#F4EAE0"/>
+      <stop offset="1" stop-color="#DFCCB7"/>
+    </linearGradient>
+
+    <!-- Right manuscript wing (warm shaded parchment) -->
+    <linearGradient id="rightWing" x1="512" y1="180" x2="814" y2="700" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ECDDD0"/>
+      <stop offset="0.55" stop-color="#D3B89E"/>
+      <stop offset="1" stop-color="#B89474"/>
+    </linearGradient>
+
+    <!-- Copper lower fold shadow (left) -->
+    <linearGradient id="leftFold" x1="214" y1="540" x2="512" y2="852" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E5833B"/>
+      <stop offset="1" stop-color="#9A3E07"/>
+    </linearGradient>
+
+    <!-- Copper lower fold (right, deeper burnished bronze) -->
+    <linearGradient id="rightFold" x1="512" y1="540" x2="810" y2="852" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#C95E18"/>
+      <stop offset="1" stop-color="#762C05"/>
+    </linearGradient>
+
+    <!-- Central precision pen nib left facet -->
+    <linearGradient id="nibLeft" x1="396" y1="360" x2="512" y2="860" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FCE0B8"/>
+      <stop offset="0.45" stop-color="#EF8E3E"/>
+      <stop offset="1" stop-color="#C4530E"/>
+    </linearGradient>
+
+    <!-- Central precision pen nib right facet -->
+    <linearGradient id="nibRight" x1="512" y1="360" x2="628" y2="860" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E5893D"/>
+      <stop offset="0.5" stop-color="#B64A08"/>
+      <stop offset="1" stop-color="#7E2D04"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded espresso tile -->
+  <rect x="0" y="0" width="1024" height="1024" rx="224" fill="url(#velumTile)"/>
+  <rect x="0" y="0" width="1024" height="1024" rx="224" fill="url(#velumGlow)"/>
+  <rect x="14" y="14" width="996" height="996" rx="212" fill="none" stroke="url(#velumBorder)" stroke-width="6"/>
+
+  <!-- Emblem group -->
+  <g>
+    <!-- Soft drop shadow under folio shield -->
+    <path d="M512 162 L818 332 L818 666 L512 868 L206 666 L206 332 Z"
+          fill="#090503" fill-opacity="0.45" transform="translate(0, 18)"/>
+
+    <!-- Upper Left Manuscript Folio Wing -->
+    <path d="M512 156 L210 326 L210 644 L512 508 Z"
+          fill="url(#leftWing)" stroke="#FFFDFA" stroke-opacity="0.55" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- Upper Right Manuscript Folio Wing -->
+    <path d="M512 156 L814 326 L814 644 L512 508 Z"
+          fill="url(#rightWing)" stroke="#FFFDFA" stroke-opacity="0.22" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- Lower Left Copper Origami Fold -->
+    <path d="M210 644 L512 508 L512 856 Z"
+          fill="url(#leftFold)" stroke="#FFD8A8" stroke-opacity="0.28" stroke-width="2" stroke-linejoin="round"/>
+
+    <!-- Lower Right Copper Origami Fold -->
+    <path d="M814 644 L512 508 L512 856 Z"
+          fill="url(#rightFold)" stroke="#3D1704" stroke-opacity="0.35" stroke-width="2" stroke-linejoin="round"/>
+
+    <!-- Subtle inner manuscript V-highlight crease -->
+    <path d="M210 326 L512 508 L814 326"
+          fill="none" stroke="#FFFDFA" stroke-opacity="0.45" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Central Fountain Pen Nib (bold iconic diamond silhouette) -->
+    <path d="M512 318 L636 566 L512 856 L388 566 Z"
+          fill="#1B110B" fill-opacity="0.30" transform="translate(0, 10)"/>
+
+    <!-- Nib left bright facet -->
+    <path d="M512 318 L512 856 L388 566 Z"
+          fill="url(#nibLeft)" stroke="#FFE8C8" stroke-opacity="0.65" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- Nib right deep facet -->
+    <path d="M512 318 L636 566 L512 856 Z"
+          fill="url(#nibRight)" stroke="#FFE8C8" stroke-opacity="0.25" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- Crisp nib slit tucked cleanly inside the nib body -->
+    <line x1="512" y1="364" x2="512" y2="546" stroke="#24150D" stroke-width="14" stroke-linecap="round"/>
+
+    <!-- Breather hole -->
+    <circle cx="512" cy="566" r="34" fill="#21140C" stroke="#FFE4BD" stroke-opacity="0.80" stroke-width="10"/>
+
+    <!-- Crisp outer silhouette edge -->
+    <path d="M512 156 L814 326 L814 644 L512 856 L210 644 L210 326 Z"
+          fill="none" stroke="#F7D5A8" stroke-opacity="0.48" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+</svg>
